@@ -1,4 +1,4 @@
- # Log-in/out & Sign up (2 days)
+ # * Log-in/out & Sign up (2 days)
 * Clowns can sign up, log-in and log-out 
 * Page will have a guest/demo log-in
 
@@ -8,7 +8,7 @@
 # * Song CRUD (2 days)
 * Create
 Logged in Clowns can upload/update tracks through the "upload" button on the header. Clowns can also upload a photo here. 
-* Read/> Update
+* Read/Update
 Logged in Clowns can view their existing tracks from the user page
 * Destroy
 Logged in Clowns can delete uploaded tracks from user page
@@ -24,6 +24,8 @@ Logged in Clowns can delete uploaded tracks from user page
 
 # * Comments (1-2 days)
 * Logged in clowns can leave comments on any track
+* Bonus: Likes
+
 
 ***
 
@@ -31,6 +33,5 @@ Logged in Clowns can delete uploaded tracks from user page
 
 * Clowns can not upload unless logged in
 * Bonus: Playlists
-* Bonus: Likes
 
 ***
