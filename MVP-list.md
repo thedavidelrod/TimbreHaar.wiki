@@ -8,11 +8,11 @@
 
 
 ##  * Song CRUD (2 days)
-* Create
+* _Create_
 Logged in Users can upload/update tracks through the "upload" button on the header. Users can also upload a photo here. 
-* Read/Update
+* _Read/Update_
 Logged in Users can view their existing tracks from the user page
-* Destroy
+* _Destroy_
 Logged in Users can delete uploaded tracks from user page
 
 
