@@ -28,7 +28,7 @@ Logged in Users can delete uploaded tracks from user page
 
 
 
-## # * User pages (2 days)
+##  * User pages (2 days)
 
 * Users can not upload unless logged in
 * Bonus: Playlists
