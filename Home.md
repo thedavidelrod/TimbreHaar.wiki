@@ -1,3 +1,3 @@
-Welcome to the TimbreShadow!
+Welcome to the TimbreHaar!
 
-TimbreShadow is a clone of [Soundcloud](https://soundcloud.com/). I wrote this as a project while attending App Academy. 
+TimbreHaar is a clone of [Soundcloud](https://soundcloud.com/). I wrote this as a project while attending App Academy. 
