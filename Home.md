@@ -4,7 +4,7 @@ Welcome to the TimbreHaar!
 _The character or quality of a musical sound or voice as distinct from its pitch and intensity._
 
 **Haar**
-_In meteorology, haar or sea fret is a cold sea fog._
+_In meteorology, Haar refers to a sea fret or a cold sea fog._
 
 
 
