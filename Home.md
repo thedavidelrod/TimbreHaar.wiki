@@ -11,4 +11,4 @@ _In meteorology, haar or sea fret is a cold sea fog._
 
 
 
-TimbreHaar is a clone of [Soundcloud](https://soundcloud.com/). Timbre Haar is a platform for sharing music, podcasts, or anything audio related. 
+TimbreHaar is a clone of [Soundcloud](https://soundcloud.com/). TimbreHaar is a platform for sharing music, podcasts, or anything audio related. 
