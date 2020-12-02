@@ -1,7 +1,5 @@
 
-### ## Hosting on Heroku (12/25/20)
-
-### ## Production README (12/25/20)
+ 
 
 
 ##  # * Log-in/out & Sign up (2 days)
@@ -36,6 +34,8 @@ Logged in Users can delete uploaded tracks from user page
 * Users can not upload unless logged in
 * Bonus: Playlists
 
+### Hosting on Heroku (12/25/20)
 
+###  Production README (12/25/20)
 
 
