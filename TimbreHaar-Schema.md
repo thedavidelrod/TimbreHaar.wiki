@@ -30,7 +30,7 @@
 * index on `tag`
 
 
-## Comments
+## `Comments`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
