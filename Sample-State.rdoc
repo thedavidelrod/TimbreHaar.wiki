@@ -1,7 +1,7 @@
 
 
 
-{
+
     entities: {
         users: {
             1: {
