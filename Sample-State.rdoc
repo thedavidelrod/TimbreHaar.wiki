@@ -91,8 +91,14 @@
             }
         }
 
-        
+     } errors: {
+    login: ["Invalid username and/or password"],
+    comments: ["Comments cannot be blank"],
+    songTitle: ["Song title cannot be blank"],
+  },
+ session: {
+    currentUserId: 1,
+  }
+}
 
-
-    }
 }
