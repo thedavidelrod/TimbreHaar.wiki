@@ -2,6 +2,7 @@
 
 
 
+    {
     entities: {
         users: {
             1: {
@@ -44,21 +45,25 @@
                 id: 1,
                 title: 'Teen Dreamin',
                 tag: '#Dream Pop',
-                description: 'single from "Mammoth Life" self-titled album'
+                description: 'single from "Mammoth Life" self-titled album',
+                comment_id: [1]
             },
             
             2: {
                 id: 2,
                 title: 'Boots & Legs',
                 tag: '#podcast',
-                description: 'a podcast dedicated to foot coverings and the things that go in them'
+                description: 'a podcast dedicated to foot coverings and the things that go in them',
+                comment_id: [2]
             },
 
             3: {
                 id: 3,
                 title: 'Old Man Yells',
                 tag: '#ambient',
-                description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn'
+                description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn',
+                comment_id: [3] 
+
             },
 
         }
@@ -90,3 +95,4 @@
 
 
     }
+}
