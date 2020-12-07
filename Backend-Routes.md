@@ -14,8 +14,9 @@
 ### `sounds`
 * `GET /api/sounds/:id` - Returns page for a sound
 * `GET /api/sounds/:user_id/sounds` - Returns all sounds uploaded by user
-* `POST /api/sounds/ - Upload a sound
-* `DELETE /api/sounds - Delete a sound
+* `PATCH /api/sounds/:sound_id` = - Updates a sound
+* `POST /api/sounds/` - Upload a sound
+* `DELETE /api/sounds` - Delete a sound
 
 ### `comments`
 * `POST /api/sounds/:sound_id/comments` - Comment create
