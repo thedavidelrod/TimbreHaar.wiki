@@ -1,14 +1,11 @@
 
-
-
-
-    {
     entities: {
         users: {
             1: {
                 id: 1
                 username: 'Cool Dude',
                 email: 'cool@dude.com',
+                imageURL: 'http://photo/user/photo1'
                 soundIds: [1],
                 commentIds: [2],
             },
@@ -18,7 +15,9 @@
                 username: 'Nick Hexum',
                 email: 'nick@311.com',
                 soundIds: [2],
-                commentIds: [1]
+                commentIds: [1],
+                imageURL: 'http://photo/user/photo2'
+
             },
             
             3: {
@@ -26,7 +25,9 @@
                 username: 'Mr. Bojangles',
                 email: 'dance@bojangles.com',
                 soundIds: [3],
-                commentIds: [3]
+                commentIds: [3],
+                imageURL: 'http://photo/user/fphoto3'
+
             
             },
         
@@ -35,7 +36,9 @@
                 username: 'Lil Rollie',
                 email: 'RIP@imissyou.com',
                 soundIds: [4],
-                commentIds: []
+                commentIds: [],
+                imageURL: 'http://photo/photo4'
+
             },
     
         }
@@ -46,7 +49,9 @@
                 title: 'Teen Dreamin',
                 tag: '#Dream Pop',
                 description: 'single from "Mammoth Life" self-titled album',
-                comment_id: [1]
+                comment_id: [1],
+                imageURL: 'http://photo/sounds/photo1'
+
             },
             
             2: {
@@ -54,7 +59,9 @@
                 title: 'Boots & Legs',
                 tag: '#podcast',
                 description: 'a podcast dedicated to foot coverings and the things that go in them',
-                comment_id: [2]
+                comment_id: [2],
+                imageURL: 'http://photo/sounds/photo2'
+
             },
 
             3: {
@@ -62,7 +69,9 @@
                 title: 'Old Man Yells',
                 tag: '#ambient',
                 description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn',
-                comment_id: [3] 
+                comment_id: [3],
+                imageURL: 'http://photo/sounds/photo3'
+
 
             },
 
@@ -91,14 +100,15 @@
             }
         }
 
-     } errors: {
+        
+
+
+    },
+    errors: {
     login: ["Invalid username and/or password"],
     comments: ["Comments cannot be blank"],
     songTitle: ["Song title cannot be blank"],
   },
- session: {
+   session: {
     currentUserId: 1,
   }
-}
-
-}
