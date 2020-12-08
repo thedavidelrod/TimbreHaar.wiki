@@ -3,11 +3,6 @@
 - `/`
   - `splash`
 
-- `/login`
-  - `SessionForm`
-
-- `/signup`
-  - `SessionForm`
 
 - `/users/:userId`
   - `ProfileComponent`
