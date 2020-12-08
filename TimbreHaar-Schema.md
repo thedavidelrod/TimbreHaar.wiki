@@ -3,9 +3,8 @@
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | primary key, not null     |
-| `username`        | string    | not null, indexed, unique |
-| `bio`             |  text     |   optional
 | `email`           | string    | not null, indexed, unique |
+| `bio`             |  text     |   optional                |
 | `session_token`   | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `created_at`      | timestamp | not null                  |
