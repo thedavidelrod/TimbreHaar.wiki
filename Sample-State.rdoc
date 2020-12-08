@@ -51,7 +51,8 @@
                 description: 'single from "Mammoth Life" self-titled album',
                 uploaderId: 2,
                 username: 'Nick Hexum',
-                comment_id: [1],
+                commentId: [1],
+                soundURL: 'http://sounds/1',
                 imageURL: 'http://photo/sounds/photo1'
 
             },
@@ -63,7 +64,8 @@
                 description: 'a podcast dedicated to foot coverings and the things that go in them',
                 uploaderId: 3,
                 username: 'Mr. Bojangles'
-                comment_id: [2],
+                commentId: [2],
+                soundURL: 'http://sounds/2',
                 imageURL: 'http://photo/sounds/photo2'
 
             },
@@ -75,7 +77,8 @@
                 description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn',
                 uploaderId: 1,
                 username: 'Nick Hexum'
-                comment_id: [3],
+                commentId: [3],
+                soundURL: 'http://sounds/3',
                 imageURL: 'http://photo/sounds/photo3'
 
 
@@ -119,4 +122,3 @@
     currentUserId: 1,
   }
 }
-
