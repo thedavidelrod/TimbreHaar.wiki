@@ -28,9 +28,10 @@
 - `Root`
   - `App`
     - `NavBar`
+    ='sessionForm
     - `Footer`
     - `MusicPlayer`
-
+    
 
 
 
