@@ -1,4 +1,5 @@
 
+    {
     entities: {
         users: {
             1: {
@@ -26,7 +27,7 @@
                 email: 'dance@bojangles.com',
                 soundIds: [3],
                 commentIds: [3],
-                imageURL: 'http://photo/user/fphoto3'
+                imageURL: 'http://photo/user/photo3'
 
             
             },
@@ -49,6 +50,7 @@
                 title: 'Teen Dreamin',
                 tag: '#Dream Pop',
                 description: 'single from "Mammoth Life" self-titled album',
+                uploaderId: 2,
                 comment_id: [1],
                 imageURL: 'http://photo/sounds/photo1'
 
@@ -59,6 +61,7 @@
                 title: 'Boots & Legs',
                 tag: '#podcast',
                 description: 'a podcast dedicated to foot coverings and the things that go in them',
+                uploaderId: 3,
                 comment_id: [2],
                 imageURL: 'http://photo/sounds/photo2'
 
@@ -69,6 +72,7 @@
                 title: 'Old Man Yells',
                 tag: '#ambient',
                 description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn',
+                uploaderId: 1
                 comment_id: [3],
                 imageURL: 'http://photo/sounds/photo3'
 
@@ -112,3 +116,4 @@
    session: {
     currentUserId: 1,
   }
+}
