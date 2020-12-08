@@ -1,5 +1,4 @@
-
-    {
+{
     entities: {
         users: {
             1: {
@@ -51,6 +50,7 @@
                 tag: '#Dream Pop',
                 description: 'single from "Mammoth Life" self-titled album',
                 uploaderId: 2,
+                username: 'Nick Hexum',
                 comment_id: [1],
                 imageURL: 'http://photo/sounds/photo1'
 
@@ -62,6 +62,7 @@
                 tag: '#podcast',
                 description: 'a podcast dedicated to foot coverings and the things that go in them',
                 uploaderId: 3,
+                username: 'Mr. Bojangles'
                 comment_id: [2],
                 imageURL: 'http://photo/sounds/photo2'
 
@@ -72,7 +73,8 @@
                 title: 'Old Man Yells',
                 tag: '#ambient',
                 description: 'Bootleg recording of my neigbhor yelling at kids running across his lawn',
-                uploaderId: 1
+                uploaderId: 1,
+                username: 'Nick Hexum'
                 comment_id: [3],
                 imageURL: 'http://photo/sounds/photo3'
 
@@ -117,3 +119,4 @@
     currentUserId: 1,
   }
 }
+
