@@ -19,5 +19,5 @@
 * `DELETE /api/sounds` - Delete a sound
 
 ### `comments`
-* `POST /api/sounds/:sound_id/comments` - Comment create
-* `DELETE /api/sounds/:sound_id/comments/:id` - Delete Comment
+* `POST /api/:sound_id/comments` - Comment create
+* `DELETE /api/:sound_id/comments/:id` - Delete Comment
